@@ -1,27 +1,44 @@
 {
   "metadata": {
-    "title": "AfriTrust Finance | Trusted Capital",
-    "description": "Participative financial institution in CEMAC zone"
+    "title": "AfriTrust Finance | Ethical Banking for Central Africa",
+    "description": "Participative financial institution building trusted capital and inclusive growth across the CEMAC zone."
   },
   "nav": {
     "about": "The Founder",
     "roadmap": "Roadmap",
     "solutions": "Solutions",
-    "partnerships": "Partnerships",
     "whyUs": "Why Us",
+    "partnerships": "Partnerships",
     "contact": "Contact"
   },
   "hero": {
     "title": "AfriTrust Finance",
     "headline": "Trusted Capital.",
     "subheadline": "Inclusive Growth.",
-    "description": "A regional participative financial institution currently under formation in the CEMAC zone.",
+    "description": "A regional participative financial institution currently under formation in the CEMAC zone — bridging ethical finance with Africa's economic dynamism.",
     "cta": "Discover our solutions",
     "ctaSecondary": "Become a partner",
     "metricZone": "CEMAC Zone",
     "metricVision": "$250M Vision",
     "metricProducts": "4 Products",
     "metricEthical": "Ethical Finance"
+  },
+  "stats": {
+    "sectionLabel": "Our Impact Vision",
+    "title": "Building the Future of Central African Finance",
+    "description": "AfriTrust Finance is designed to become a transformative force across the CEMAC economic zone.",
+    "countries": "6",
+    "countriesLabel": "CEMAC Countries",
+    "countriesDesc": "Cameroon, Chad, CAR, Congo, Gabon, Equatorial Guinea",
+    "target": "$250M",
+    "targetLabel": "Capital Target",
+    "targetDesc": "Strategic vision for regional financial leadership",
+    "products": "4",
+    "productsLabel": "Financial Products",
+    "productsDesc": "Murabaha, Ijara, Musharaka & Digital Microfinance",
+    "population": "60M+",
+    "populationLabel": "People to Serve",
+    "populationDesc": "Across the CEMAC economic community"
   },
   "founder": {
     "sectionLabel": "The Founder",
@@ -30,6 +47,23 @@
     "quote": "We are building more than just a bank; we are creating a bridge for shared prosperity.",
     "name": "Check HAMODI",
     "role": "Founder & President"
+  },
+  "trust": {
+    "sectionLabel": "Trust & Compliance",
+    "title": "Built on Integrity, Governed by Standards",
+    "description": "AfriTrust Finance is being structured in full compliance with CEMAC banking regulations and international ethical finance standards.",
+    "cobac": "COBAC Compliance",
+    "cobacDesc": "Structured under the supervision of the Central African Banking Commission",
+    "beac": "BEAC Standards",
+    "beacDesc": "Aligned with Bank of Central African States monetary policies",
+    "sharia": "Shariah Governance",
+    "shariaDesc": "Independent Shariah board ensuring compliance with participative finance principles",
+    "aml": "AML/CFT Framework",
+    "amlDesc": "Anti-money laundering and counter-terrorism financing protocols",
+    "iso": "International Standards",
+    "isoDesc": "Working towards ISO 27001 certification for information security",
+    "ethical": "Ethical Charter",
+    "ethicalDesc": "Commitment to transparency, fairness, and shared value creation"
   },
   "roadmap": {
     "sectionLabel": "Strategic Roadmap",
@@ -71,21 +105,77 @@
       "description": "Mobile-accessible micro-credit solutions for total financial inclusion."
     }
   },
+  "appPreview": {
+    "sectionLabel": "Digital Banking",
+    "title": "Banking at Your Fingertips",
+    "description": "AfriTrust Finance is building a next-generation digital platform that brings ethical banking directly to your smartphone — accessible, secure, and designed for Africa.",
+    "feature1": "Mobile Money Integration",
+    "feature1Desc": "Seamless integration with Orange Money, MTN MoMo, and local payment networks.",
+    "feature2": "Instant Transfers",
+    "feature2Desc": "Send and receive money across all 6 CEMAC countries in real time.",
+    "feature3": "Smart Savings",
+    "feature3Desc": "Ethical savings products with transparent profit-sharing mechanisms.",
+    "feature4": "QR Payments",
+    "feature4Desc": "Pay merchants instantly with secure QR code technology.",
+    "comingSoon": "Coming Soon",
+    "notify": "Get Notified at Launch"
+  },
+  "howItWorks": {
+    "sectionLabel": "How It Works",
+    "title": "Your Journey with AfriTrust",
+    "step1Title": "Apply Online",
+    "step1Desc": "Submit your application through our secure digital platform — no paperwork needed.",
+    "step2Title": "Get Verified",
+    "step2Desc": "Our compliance team reviews your application with full transparency and speed.",
+    "step3Title": "Choose Your Product",
+    "step3Desc": "Select from our range of ethical financial solutions tailored to your needs.",
+    "step4Title": "Start Growing",
+    "step4Desc": "Access your funds and begin building your business or personal wealth ethically."
+  },
   "whyUs": {
     "sectionLabel": "Why AfriTrust",
     "title": "Why Choose AfriTrust Finance?",
     "ethics": {
       "title": "Ethics & Transparency",
-      "description": "Management aligned with participative finance principles."
+      "description": "Management aligned with participative finance principles — no hidden fees, complete transparency in every transaction."
     },
     "expertise": {
       "title": "Regional Expertise",
-      "description": "Deep knowledge of the CEMAC zone market."
+      "description": "Deep knowledge of the CEMAC zone market, built on decades of experience in Central African economics."
     },
     "innovation": {
       "title": "Fintech Innovation",
-      "description": "Modern, fast, and secure banking services."
+      "description": "Modern, fast, and secure banking services powered by cutting-edge technology and mobile-first design."
     }
+  },
+  "testimonials": {
+    "sectionLabel": "What People Say",
+    "title": "Voices of Confidence",
+    "quote1": "AfriTrust Finance represents exactly what Central Africa needs — a financial institution that combines ethical values with modern innovation. This is a groundbreaking initiative.",
+    "author1": "Dr. Amadou Bello",
+    "role1": "Financial Advisor, CEMAC Region",
+    "quote2": "The vision behind AfriTrust is compelling — participative finance has enormous potential in the CEMAC zone. I'm excited to see this institution take shape.",
+    "author2": "Marie-Claire Ndongo",
+    "role2": "Investment Strategist, Douala",
+    "quote3": "As someone who has worked in Islamic finance across Africa, I believe AfriTrust Finance's model is perfectly positioned for the Central African market.",
+    "author3": "Ibrahim Moussa",
+    "role3": "Shariah Finance Consultant"
+  },
+  "news": {
+    "sectionLabel": "Latest Updates",
+    "title": "News & Milestones",
+    "article1Title": "AfriTrust Finance Structuring Phase Underway",
+    "article1Desc": "The founding team has initiated the regulatory structuring process for establishing operations in the CEMAC zone.",
+    "article1Date": "2026",
+    "article1Tag": "Milestone",
+    "article2Title": "Strategic Advisory Board Being Formed",
+    "article2Desc": "AfriTrust Finance is assembling a distinguished advisory board of experts in Islamic finance, Central African economics, and fintech innovation.",
+    "article2Date": "2026",
+    "article2Tag": "Team",
+    "article3Title": "Investor Interest Growing in Ethical Finance",
+    "article3Desc": "The global ethical finance market continues to expand, with increasing interest from institutional investors in the Central African region.",
+    "article3Date": "2026",
+    "article3Tag": "Industry"
   },
   "partnerships": {
     "sectionLabel": "Partnership Opportunities",
@@ -106,20 +196,27 @@
     "orgPlaceholder": "Your organization",
     "messageLabel": "Message",
     "messagePlaceholder": "Your message...",
-    "submit": "Send",
+    "submit": "Send Message",
     "status": "In Formation",
     "location": "Cameroon — CEMAC Zone",
     "email": "contact@afritrustfinance.com",
     "phone": "+237 XXX XXX XXX"
   },
   "footer": {
-    "description": "AfriTrust Finance — Participative financial institution under formation in the CEMAC zone.",
+    "description": "AfriTrust Finance — Participative financial institution under formation in the CEMAC zone. Building trusted capital for inclusive growth across Central Africa.",
     "quickLinks": "Quick Links",
     "about": "About",
     "legal": "Legal Notice",
     "privacy": "Privacy Policy",
     "terms": "Terms & Conditions",
     "followUs": "Follow Us",
-    "rights": "All rights reserved"
+    "rights": "All rights reserved",
+    "solutions": "Solutions",
+    "regulatory": "Regulatory",
+    "regulatoryText": "AfriTrust Finance is currently in the structuring phase and is not yet a licensed financial institution. All activities are conducted in compliance with applicable CEMAC regulations under the supervision of COBAC.",
+    "newsletter": "Stay Informed",
+    "newsletterDesc": "Subscribe to receive updates on our progress and launch timeline.",
+    "newsletterPlaceholder": "Enter your email",
+    "subscribe": "Subscribe"
   }
 }
