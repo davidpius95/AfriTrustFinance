@@ -1,0 +1,125 @@
+{
+  "metadata": {
+    "title": "AfriTrust Finance | Capital de Confiance",
+    "description": "Institution financière participative en zone CEMAC"
+  },
+  "nav": {
+    "about": "Le Fondateur",
+    "roadmap": "Feuille de Route",
+    "solutions": "Solutions",
+    "partnerships": "Partenariats",
+    "whyUs": "Pourquoi Nous",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "AfriTrust Finance",
+    "headline": "Capital de Confiance.",
+    "subheadline": "Croissance Inclusive.",
+    "description": "Une institution financière participative d'envergure régionale en cours de constitution en zone CEMAC.",
+    "cta": "Découvrir nos solutions",
+    "ctaSecondary": "Devenir partenaire",
+    "metricZone": "Zone CEMAC",
+    "metricVision": "Vision $250M",
+    "metricProducts": "4 Produits",
+    "metricEthical": "Finance Éthique"
+  },
+  "founder": {
+    "sectionLabel": "Le Fondateur",
+    "title": "Mot du Fondateur & Président",
+    "description": "Sous l'impulsion de Check HAMODI, AfriTrust Finance naît d'une ambition : connecter la rigueur de la finance éthique au dynamisme économique de l'Afrique Centrale.",
+    "quote": "Nous bâtissons bien plus qu'une banque ; nous créons un pont pour une prospérité partagée.",
+    "name": "Check HAMODI",
+    "role": "Fondateur & Président"
+  },
+  "roadmap": {
+    "sectionLabel": "Feuille de Route Stratégique",
+    "title": "Notre Trajectoire de Croissance",
+    "phase1Label": "Phase 1",
+    "phase1Amount": "$10M",
+    "phase1Title": "Microfinance Institutionnelle",
+    "phase1Description": "Lancement des opérations de microfinance avec une approche participative et éthique.",
+    "phase2Label": "Phase 2",
+    "phase2Amount": "$100M",
+    "phase2Title": "Transformation Bancaire",
+    "phase2Description": "Expansion vers une licence bancaire complète avec des services financiers diversifiés.",
+    "phase3Label": "Phase 3",
+    "phase3Amount": "$250M",
+    "phase3Title": "Groupe Financier Régional",
+    "phase3Description": "Devenir un acteur financier majeur de la zone CEMAC avec une présence multi-pays."
+  },
+  "solutions": {
+    "sectionLabel": "Nos Solutions Financières",
+    "title": "Des Produits Adaptés à Vos Besoins",
+    "murabaha": {
+      "name": "Murabaha",
+      "subtitle": "Financement Commercial",
+      "description": "Financement d'actifs et de stocks avec une marge transparente pour soutenir le commerce local."
+    },
+    "ijara": {
+      "name": "Ijara",
+      "subtitle": "Leasing Éthique",
+      "description": "Location-vente d'équipements et de véhicules pour la modernisation des PME."
+    },
+    "musharaka": {
+      "name": "Musharaka",
+      "subtitle": "Partenariat",
+      "description": "Co-investissement dans des projets porteurs avec partage des profits et des risques."
+    },
+    "microfinance": {
+      "name": "Micro-Finance Digitale",
+      "subtitle": "Inclusion Financière",
+      "description": "Solutions de micro-crédit accessibles via mobile pour une inclusion financière totale."
+    }
+  },
+  "whyUs": {
+    "sectionLabel": "Pourquoi AfriTrust",
+    "title": "Pourquoi Choisir AfriTrust Finance ?",
+    "ethics": {
+      "title": "Éthique & Transparence",
+      "description": "Une gestion conforme aux principes de la finance participative."
+    },
+    "expertise": {
+      "title": "Expertise Régionale",
+      "description": "Une connaissance profonde du marché de la zone CEMAC."
+    },
+    "innovation": {
+      "title": "Innovation Fintech",
+      "description": "Des services bancaires modernes, rapides et sécurisés."
+    }
+  },
+  "partnerships": {
+    "sectionLabel": "Opportunités de Partenariat",
+    "title": "Rejoignez un Projet Pionnier",
+    "description": "AfriTrust Finance est actuellement en phase de structuration et de levée de fonds. Nous invitons les investisseurs institutionnels et partenaires stratégiques à rejoindre ce projet pionnier en Afrique Centrale.",
+    "cta": "Devenir partenaire",
+    "badge": "En cours de constitution"
+  },
+  "contact": {
+    "sectionLabel": "Contact",
+    "title": "Contactez-Nous",
+    "description": "Vous souhaitez en savoir plus sur AfriTrust Finance ? Nous serions ravis d'échanger avec vous.",
+    "nameLabel": "Nom",
+    "namePlaceholder": "Votre nom complet",
+    "emailLabel": "Email",
+    "emailPlaceholder": "votre@email.com",
+    "orgLabel": "Organisation",
+    "orgPlaceholder": "Votre organisation",
+    "messageLabel": "Message",
+    "messagePlaceholder": "Votre message...",
+    "submit": "Envoyer",
+    "status": "En cours de constitution",
+    "location": "Cameroun — Zone CEMAC",
+    "email": "contact@afritrustfinance.com",
+    "phone": "+237 XXX XXX XXX"
+  },
+  "footer": {
+    "description": "AfriTrust Finance — Institution financière participative en cours de constitution en zone CEMAC.",
+    "quickLinks": "Liens Rapides",
+    "about": "À Propos",
+    "legal": "Mentions Légales",
+    "privacy": "Politique de Confidentialité",
+    "terms": "Conditions Générales",
+    "followUs": "Suivez-Nous",
+    "rights": "Tous droits réservés"
+  }
+}

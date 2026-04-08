@@ -1,26 +1,169 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-coral-red: #FF4E5E;
+  --color-sun-yellow: #FFB600;
+  --color-accent-blue: #2F52D2;
+  --color-light-blue-border: #D6E6FF;
+  --color-navy-dark: #1A1A2E;
+  --color-navy-800: #1E2A4A;
+  --color-neutral-900: #171717;
+  --color-neutral-800: #262626;
+  --color-neutral-600: #525252;
+  --color-neutral-400: #a3a3a3;
+  --color-neutral-200: #e5e5e5;
+  --color-neutral-100: #F5F5F5;
+  --color-neutral-50: #FAFAFA;
+
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-arabic: var(--font-noto-arabic), 'Noto Sans Arabic', sans-serif;
+
+  --breakpoint-3xl: 1920px;
+  --breakpoint-4xl: 2900px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Fluid typography */
+@media (min-width: 2900px) {
+  html { font-size: calc(0.625rem + 0.417vw); }
+}
+@media (max-width: 1920px) {
+  html { font-size: calc(0.813rem + 0.208vw); }
+}
+@media (max-width: 1280px) {
+  html { font-size: calc(0.5rem + 0.35vw); }
+}
+@media (max-width: 991px) {
+  html { font-size: 16px; }
+}
+
+/* Global styles */
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: var(--color-neutral-900);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+[dir="rtl"] body {
+  font-family: var(--font-arabic);
+}
+
+/* Character animation overflow hidden */
+[data-text-split] .word {
+  overflow: hidden;
+  display: inline-block;
+}
+
+[data-text-split] .char {
+  display: inline-block;
+}
+
+/* Gradient text utility */
+.gradient-text {
+  background: linear-gradient(90deg, #FF4E5E, #FFB600);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Gradient border utility */
+.gradient-border {
+  position: relative;
+}
+
+.gradient-border::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #FF4E5E, #FFB600);
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* Nav link gradient underline */
+.nav-link {
+  background-image: linear-gradient(90deg, #FF4E5E, #FFB600);
+  background-size: 0% 0.15rem;
+  background-repeat: no-repeat;
+  background-position: left bottom;
+  transition: background-size 0.25s ease-out;
+}
+
+[dir="rtl"] .nav-link {
+  background-position: right bottom;
+}
+
+.nav-link:hover {
+  background-size: 100% 0.15rem;
+}
+
+/* Card hover effects */
+.card-hover {
+  border: 1px solid rgba(214, 230, 255, 0.5);
+  transition: border-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.card-hover:hover {
+  border-color: #D6E6FF;
+  box-shadow: 0 0 4px rgba(47, 82, 210, 0.1);
+}
+
+.card-hover .card-image {
+  transition: transform 0.3s ease-in-out;
+}
+
+.card-hover:hover .card-image {
+  transform: scale(1.1);
+}
+
+/* Button gradient */
+.btn-gradient {
+  background: linear-gradient(90deg, #FF4E5E, #FFB600);
+  background-size: 200% 100%;
+  background-position: left center;
+  transition: background-position 0.4s ease-out, transform 0.2s ease-out;
+}
+
+.btn-gradient:hover {
+  background-position: right center;
+  transform: translateY(-1px);
+}
+
+/* Swiper custom styles */
+.swiper-logo .swiper-wrapper {
+  transition-timing-function: linear;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1a1;
+}
+
+/* Selection color */
+::selection {
+  background: rgba(255, 78, 94, 0.2);
+  color: #171717;
 }
